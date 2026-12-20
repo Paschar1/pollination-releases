@@ -1,0 +1,7 @@
+{
+  "beta": {
+    "version": "0.3.3",
+    "notes": "Owner-only Software Updates page. Read-only release information; no installation or database changes."
+  },
+  "stable": null
+}
