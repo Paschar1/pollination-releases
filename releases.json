@@ -1,7 +1,7 @@
 {
   "beta": {
-    "version": "0.3.3",
-    "notes": "Owner-only Software Updates page. Read-only release information; no installation or database changes."
+    "version": "0.3.9",
+    "notes": "Software Updates now retrieves the public release feed in Cloudflare Workers. Includes version comparison, release notes, last checked timestamp and connection diagnostics. Update installation is not yet available."
   },
   "stable": null
 }
